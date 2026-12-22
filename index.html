@@ -171,6 +171,10 @@
     .close-band h3 { font-family: var(--font-display); font-size: 1.3rem; margin-bottom: 6px; }
     .close-band p { color: var(--ink-sec); max-width: 58ch; line-height: 1.5; }
     .top-btn { text-decoration: none; background: var(--accent); color: #FFFFFF; font-family: var(--font-mono); font-size: 12px; padding: 10px 18px; border-radius: 999px; white-space: nowrap; }
+    .repo-btn { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; border: 1px solid var(--accent); color: var(--accent); background: transparent; font-family: var(--font-mono); font-size: 12px; padding: 9px 16px; border-radius: 999px; white-space: nowrap; transition: background 0.15s ease, color 0.15s ease; }
+    .repo-btn:hover { background: var(--accent); color: #FFFFFF; }
+    .hero-actions { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .close-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 
     /* Lightbox */
     .lightbox {
@@ -238,6 +242,9 @@
           <p>
             Este dossier documenta siete proyectos terminados en automatización industrial, control PID, diseño electromecánico, diagnóstico vehicular UDS y validación de datos, acompañados de su evidencia visual real.
           </p>
+          <div class="hero-actions">
+            <a class="repo-btn" href="https://github.com/BigBuda2305/mechatronics-automation-portfolio" target="_blank" rel="noopener noreferrer">Repositorio de código (7 proyectos) ↗</a>
+          </div>
         </div>
         <div class="hero-metrics">
           <div class="h-stat">
@@ -442,7 +449,10 @@
           <h3>Siguiente paso para revisión técnica</h3>
           <p>Haz clic en cualquier imagen para ampliarla. Todos los archivos fuente, simulaciones Scilab, proyectos OpenPLC, modelos STEP/Gerber y la documentación en Anytype están listos para auditoría en vivo.</p>
         </div>
-        <a class="top-btn" href="#top">Volver al resumen ↑</a>
+        <div class="close-actions">
+          <a class="repo-btn" href="https://github.com/BigBuda2305/mechatronics-automation-portfolio" target="_blank" rel="noopener noreferrer">Ver repositorio en GitHub ↗</a>
+          <a class="top-btn" href="#top">Volver al resumen ↑</a>
+        </div>
       </section>
     </main>
   </div>
